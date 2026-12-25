@@ -1,0 +1,37 @@
+{
+  "name": "razorcut",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "runtime": "node scripts/runtime.mjs",
+    "dev": "npm run runtime && vite",
+    "build": "npm run runtime && vite build",
+    "preview": "vite preview",
+    "test": "tsc && vitest run",
+    "format": "prettier --write src server tests scripts *.ts"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "mediabunny": "^1.66.8",
+    "onnxruntime-web": "^1.31.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@fontsource/barlow-semi-condensed": "^6.0.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "@webgpu/types": "^0.1.74",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
