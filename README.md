@@ -79,3 +79,5 @@ The language model needs a free [Groq](https://console.groq.com) key in `GROQ_AP
 ## Licence
 
 MIT. Models, fonts and libraries keep their own: see [THIRD_PARTY.md](THIRD_PARTY.md).
+
+Built by [Siddharth T. Selvan](https://agreeablestructure95.github.io/), with Claude as a coding assistant.
