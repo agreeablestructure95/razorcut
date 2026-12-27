@@ -132,6 +132,10 @@ export function Assistant({ ed, time }: { ed: Editor; time: number }) {
           </button>
         </div>
       </form>
+      <p className="notes">
+        Your footage and voice stay on this computer. For requests that need the language model, your words and the
+        transcript go to Groq, which runs it.
+      </p>
     </div>
   );
 }
