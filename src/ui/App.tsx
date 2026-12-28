@@ -157,7 +157,7 @@ export function App() {
             "Today we're going to make a paper plane fly twice as far.",
           ].map((t, i) => (
             <div key={t} className={i < 2 ? "out" : ""}>
-              <img src={`sample/still-${i + 1}.jpg`} alt="" />
+              <img src={`sample/still-${i + 1}.jpg`} alt="" width={960} height={540} />
               <span>{t}</span>
             </div>
           ))}

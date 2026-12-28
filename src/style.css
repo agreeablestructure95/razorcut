@@ -870,3 +870,20 @@ legend {
     }
   }
 }
+
+/* a phone zooms in on any field smaller than this */
+@media (pointer: coarse) {
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
